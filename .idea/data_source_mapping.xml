@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/1_customer_segmentation.sql" value="73e53345-76e0-4aa2-ae6f-2aaed89a1a0d" />
+    <file url="file://$PROJECT_DIR$/2_cohort_analysis.sql" value="73e53345-76e0-4aa2-ae6f-2aaed89a1a0d" />
+    <file url="file://$PROJECT_DIR$/3_retention_analysis.sql" value="73e53345-76e0-4aa2-ae6f-2aaed89a1a0d" />
+    <file url="file://$PROJECT_DIR$/cohort_analysis_view.sql" value="73e53345-76e0-4aa2-ae6f-2aaed89a1a0d" />
+  </component>
+</project>
